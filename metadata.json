@@ -1,0 +1,7 @@
+{
+  "name": "Mobile Inventory Pro",
+  "description": "A comprehensive purchase and sales management system for mobile devices with unique IMEI tracking, stock categorization, and sales reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
